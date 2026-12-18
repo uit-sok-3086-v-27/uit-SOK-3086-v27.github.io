@@ -1,5 +1,5 @@
 {% include navbar.html %}{% include top-box.html %}
-# Course Plan SOK-3021 Economic Analysis of Time Series
+# Course Plan SOK-3086-1 27V Økonometri: Tidsserier
 
 | Session  | Date | To do                                            |
 |------------------|---------|------------------------------------------------------------------|
